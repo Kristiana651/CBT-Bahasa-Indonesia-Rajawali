@@ -1,0 +1,442 @@
+[
+  {
+    "id": 1,
+    "question": "Apa tujuan utama seseorang membaca teks petunjuk?",
+    "options": [
+      "Mengetahui langkah melakukan sesuatu",
+      "Menghibur pembaca dengan cerita khayalan",
+      "Menceritakan pengalaman pribadi",
+      "Menggambarkan keindahan tempat"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 2,
+    "question": "Bacalah kalimat berikut: “Rani gemar membaca buku cerita setiap sore.” Hobi Rani adalah ....",
+    "options": [
+      "menulis",
+      "membaca",
+      "bersepeda",
+      "menyanyi"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 3,
+    "question": "Kata dasar dari kata “membacakan” adalah ....",
+    "options": [
+      "baca",
+      "bacakan",
+      "membaca",
+      "bacaan"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 4,
+    "question": "Kata yang menggunakan awalan me- dengan tepat adalah ....",
+    "options": [
+      "mebaca",
+      "menulis",
+      "memukul-kan",
+      "mejalan"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 5,
+    "question": "Perubahan kata dasar “sapu” setelah mendapat awalan me- yang tepat adalah ....",
+    "options": [
+      "mesapu",
+      "menyapu",
+      "mensapu",
+      "memsapu"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 6,
+    "question": "Kalimat yang menggunakan kata berimbuhan me- dengan benar adalah ....",
+    "options": [
+      "Ibu memasak sayur di dapur.",
+      "Adik me makan roti.",
+      "Ayah men-sapu halaman.",
+      "Rina me tulis cerita."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 7,
+    "question": "Akhiran -kan pada kata “ambilkan” dalam kalimat “Tolong ambilkan buku itu” menyatakan ....",
+    "options": [
+      "perintah melakukan sesuatu untuk orang lain",
+      "nama tempat",
+      "kata sifat",
+      "jumlah benda"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 8,
+    "question": "Kalimat yang menggunakan akhiran -lah dengan tepat adalah ....",
+    "options": [
+      "Bacalah petunjuk sebelum bekerja.",
+      "Bacakan buku itu kemarin.",
+      "Membaca buku di taman.",
+      "Ia membaca dengan cepat."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 9,
+    "question": "Kata “rapikan” berasal dari kata dasar ....",
+    "options": [
+      "rapi",
+      "rapikan",
+      "rap",
+      "api"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 10,
+    "question": "Manakah kalimat ajakan yang santun?",
+    "options": [
+      "Tutup pintu sekarang!",
+      "Marilah kita menjaga kebersihan kelas.",
+      "Kamu harus diam!",
+      "Aku sedang membaca."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 11,
+    "question": "Saat menceritakan hobi di depan kelas, hal yang sebaiknya disampaikan adalah ....",
+    "options": [
+      "nama hobi, alasan menyukai, dan manfaatnya",
+      "alamat rumah teman",
+      "harga semua barang di rumah",
+      "cerita yang tidak berhubungan"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 12,
+    "question": "Bacalah paragraf: “Dito senang berkebun. Setiap pagi ia menyiram tanaman dan mencabut rumput liar. Ia merasa senang melihat tanaman tumbuh subur.” Gagasan utama paragraf tersebut adalah ....",
+    "options": [
+      "Dito senang berkebun.",
+      "Dito membeli pot baru.",
+      "Rumput liar tumbuh cepat.",
+      "Tanaman harus dijual."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 13,
+    "question": "Berdasarkan paragraf pada soal sebelumnya, kegiatan yang dilakukan Dito setiap pagi adalah ....",
+    "options": [
+      "membaca koran",
+      "menyiram tanaman dan mencabut rumput liar",
+      "bermain sepak bola",
+      "membeli tanaman"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 14,
+    "question": "Informasi yang tepat dari sebuah infografik biasanya diperoleh dengan cara ....",
+    "options": [
+      "membaca judul, gambar, simbol, dan keterangan",
+      "melihat warna saja",
+      "menebak tanpa membaca",
+      "membaca bagian paling bawah saja"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 15,
+    "question": "Jika infografik menunjukkan 18 siswa suka membaca dan 12 siswa suka menggambar, jumlah seluruh siswa adalah ....",
+    "options": [
+      "20 siswa",
+      "28 siswa",
+      "30 siswa",
+      "32 siswa"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 16,
+    "question": "Kalimat utama biasanya berisi ....",
+    "options": [
+      "pokok pembahasan paragraf",
+      "contoh tambahan saja",
+      "nama penulis",
+      "tanda baca"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 17,
+    "question": "Manakah kalimat yang menggunakan tanda baca titik dengan benar?",
+    "options": [
+      "Saya suka membaca buku.",
+      "Saya suka membaca buku,",
+      "Saya suka membaca buku?",
+      "Saya suka membaca buku!."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 18,
+    "question": "Penulisan huruf kapital yang tepat terdapat pada kalimat ....",
+    "options": [
+      "pada hari Senin, kami berolahraga.",
+      "Pada hari senin, kami berolahraga.",
+      "Pada hari Senin, kami berolahraga.",
+      "pada Hari Senin, kami berolahraga."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 19,
+    "question": "Sinonim kata “rajin” adalah ....",
+    "options": [
+      "malas",
+      "tekun",
+      "lambat",
+      "lemah"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 20,
+    "question": "Antonim kata “ramai” adalah ....",
+    "options": [
+      "riuh",
+      "bising",
+      "sepi",
+      "meriah"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 21,
+    "question": "Urutan yang tepat untuk membuat teh adalah ....",
+    "options": [
+      "menuang air, memasukkan teh, menyiapkan gelas",
+      "menyiapkan gelas, memasukkan teh, menuang air panas",
+      "meminum teh, menuang air, memasukkan teh",
+      "memasukkan gula setelah gelas dicuci saja"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 22,
+    "question": "Kalimat yang termasuk fakta adalah ....",
+    "options": [
+      "Buku itu memiliki 120 halaman.",
+      "Membaca adalah kegiatan paling menyenangkan di dunia.",
+      "Warna biru adalah warna tercantik.",
+      "Cerita itu sangat luar biasa."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 23,
+    "question": "Ketika teman menyampaikan pendapat, sikap yang baik adalah ....",
+    "options": [
+      "memotong pembicaraan",
+      "menertawakan pendapatnya",
+      "mendengarkan dengan saksama",
+      "berbicara sendiri"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 24,
+    "question": "Tujuan mencantumkan sumber informasi pada tugas adalah ....",
+    "options": [
+      "agar tulisan menjadi lebih panjang",
+      "menghargai pemilik informasi dan menunjukkan asal informasi",
+      "supaya tidak perlu membaca",
+      "agar gambar terlihat menarik"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 25,
+    "question": "Kalimat penutup yang tepat setelah presentasi hobi adalah ....",
+    "options": [
+      "Sekian cerita tentang hobi saya, terima kasih.",
+      "Pokoknya begitu saja.",
+      "Kalian harus menyukai hobi saya.",
+      "Saya tidak mau menjelaskan lagi."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 26,
+    "question": "Bacalah teks: “Setiap Jumat, siswa kelas 5 membersihkan ruang kelas. Mereka menyapu lantai, menghapus papan tulis, dan merapikan meja.” Kapan siswa kelas 5 membersihkan kelas?",
+    "options": [
+      "Setiap Senin",
+      "Setiap Rabu",
+      "Setiap Jumat",
+      "Setiap Sabtu"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 27,
+    "question": "Berdasarkan teks pada soal sebelumnya, kegiatan yang TIDAK disebutkan adalah ....",
+    "options": [
+      "menyapu lantai",
+      "menghapus papan tulis",
+      "merapikan meja",
+      "mengecat dinding"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 28,
+    "question": "Kalimat yang merupakan pendapat adalah ....",
+    "options": [
+      "Sekolah memiliki enam ruang kelas.",
+      "Perpustakaan buka pukul delapan.",
+      "Menurut saya, membaca buku sangat menyenangkan.",
+      "Ada 25 siswa di kelas."
+    ],
+    "answer": 2
+  },
+  {
+    "id": 29,
+    "question": "Kata berimbuhan me- yang tepat dari kata dasar “gambar” adalah ....",
+    "options": [
+      "menggambar",
+      "memgambar",
+      "menyambar",
+      "megambar"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 30,
+    "question": "Kata berimbuhan me- yang tepat dari kata dasar “cat” adalah ....",
+    "options": [
+      "mencat",
+      "mengcat",
+      "memcat",
+      "mengecatkan"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 31,
+    "question": "Kalimat yang menggunakan kata “menyanyikan” dengan tepat adalah ....",
+    "options": [
+      "Adik menyanyikan lagu daerah.",
+      "Ibu menyanyikan ke pasar.",
+      "Ayah menyanyikan sepeda.",
+      "Mereka menyanyikan buku."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 32,
+    "question": "Akhiran -kan pada kata “tuliskan” terdapat dalam kalimat ....",
+    "options": [
+      "Tuliskan namamu pada lembar jawaban.",
+      "Tulisan itu sangat rapi.",
+      "Adik menulis surat.",
+      "Penulis itu terkenal."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 33,
+    "question": "Kata yang tepat untuk melengkapi kalimat “Tolong ... jendela itu agar udara segar masuk” adalah ....",
+    "options": [
+      "bukalah",
+      "membuka",
+      "dibuka",
+      "terbuka"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 34,
+    "question": "Perhatikan kalimat: “Siti membaca buku, sedangkan Beni menggambar.” Kata hubung pada kalimat tersebut adalah ....",
+    "options": [
+      "Siti",
+      "membaca",
+      "sedangkan",
+      "menggambar"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 35,
+    "question": "Kalimat tanya yang tepat untuk menanyakan tempat adalah ....",
+    "options": [
+      "Siapa yang membaca?",
+      "Di mana kamu membeli buku?",
+      "Kapan kamu berangkat?",
+      "Mengapa kamu terlambat?"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 36,
+    "question": "Kalimat yang menggunakan tanda koma dengan tepat adalah ....",
+    "options": [
+      "Ibu membeli beras, gula, dan minyak.",
+      "Ibu, membeli beras gula dan minyak.",
+      "Ibu membeli, beras gula, dan minyak.",
+      "Ibu membeli beras gula dan, minyak."
+    ],
+    "answer": 0
+  },
+  {
+    "id": 37,
+    "question": "Penulisan nama orang yang benar adalah ....",
+    "options": [
+      "andi saputra",
+      "Andi saputra",
+      "andi Saputra",
+      "Andi Saputra"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 38,
+    "question": "Kalimat yang paling efektif adalah ....",
+    "options": [
+      "Para siswa-siswa sedang belajar.",
+      "Siswa kelas 5 sedang belajar.",
+      "Semua para siswa sedang belajar semua.",
+      "Siswa kelas 5 semuanya pada sedang belajar."
+    ],
+    "answer": 1
+  },
+  {
+    "id": 39,
+    "question": "Bacalah kalimat: “Hujan turun sangat deras sehingga pertandingan ditunda.” Mengapa pertandingan ditunda?",
+    "options": [
+      "Karena pemain terlambat",
+      "Karena hujan turun sangat deras",
+      "Karena lapangan terlalu luas",
+      "Karena penonton pulang"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 40,
+    "question": "Judul yang paling sesuai untuk teks tentang cara menanam cabai di pot adalah ....",
+    "options": [
+      "Liburan ke Pantai",
+      "Cara Menanam Cabai di Pot",
+      "Permainan Tradisional",
+      "Hewan Peliharaan"
+    ],
+    "answer": 1
+  }
+]

@@ -1,0 +1,16 @@
+CBT OFFLINE BAHASA INDONESIA – SD RAJAWALI KELAS 5
+Isi paket:
+- index.html: aplikasi ujian dan dashboard guru
+- questions.json: 40 soal pilihan ganda
+- manifest.webmanifest dan sw.js: dukungan PWA/offline
+- icons/: ikon aplikasi
+
+PENTING:
+1. Paket ini menggunakan PIN ujian 202627 dan PIN guru 262626. Ubah kedua PIN di index.html sebelum dipublikasikan.
+2. Repository GitHub Pages bersifat PUBLIC. Siapa pun dapat melihat file, soal, dan PIN di dalam kode. PIN hanya penghalang sederhana, bukan keamanan ujian yang kuat.
+3. Data nilai tersimpan lokal di browser/perangkat masing-masing, tidak otomatis terkirim ke guru. Guru perlu ekspor CSV dari setiap perangkat.
+4. Untuk mode offline, buka situs sekali saat online agar service worker menyimpan file. Setelah itu uji dengan mode pesawat.
+5. Dashboard guru dibuka dengan menambahkan #guru pada alamat aplikasi, misalnya .../cbt-bahasa-indonesia/#guru.
+6. Untuk mengganti soal, edit questions.json dengan format JSON yang sama.
+
+Materi soal mencakup pemahaman bacaan, hobi, imbuhan me-, akhiran -lah/-kan, gagasan utama, informasi infografik, tanda baca, huruf kapital, sinonim-antonim, teks petunjuk, fakta-opini, dan etika berdiskusi.
